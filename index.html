@@ -6,7 +6,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DESISEM - Soluciones Empresariales a Medida</title>
     <meta name="description"
-        content="Desarrollo de Sistemas Empresariales DESISEM. Especialistas en software a medida desde hace más de 30 años. Damos solución a su emprendimiento.">
+        content="Desarrollo de Sistemas Empresariales DESISEM. Especialistas en software a medida desde hace más de 30 años. Damos solución a su empresa.">
+    <link rel="canonical" href="https://desisem.online/">
+
+    <!-- Iconos -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <!-- Redes sociales -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DESISEM">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:title" content="DESISEM - Software empresarial a la medida">
+    <meta property="og:description"
+        content="Más de 30 años desarrollando sistemas empresariales, aplicaciones y soluciones en la nube para empresas en México.">
+    <meta property="og:url" content="https://desisem.online/">
+    <meta property="og:image" content="https://desisem.online/og-desem.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DESISEM - Software empresarial a la medida">
+    <meta name="twitter:description"
+        content="Más de 30 años desarrollando sistemas empresariales, aplicaciones y soluciones en la nube.">
+    <meta name="twitter:image" content="https://desisem.online/og-desem.png">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "DESISEM",
+            "url": "https://desisem.online/",
+            "logo": "https://desisem.online/assets/img/logo.png",
+            "description": "Desarrollo de sistemas empresariales y software a la medida.",
+            "email": "desisem.mx@gmail.com",
+            "telephone": "+52 22 1150 7567",
+            "areaServed": "MX",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "MX"
+            }
+        }
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,13 +90,17 @@
     <main>
         <section id="hero">
             <div class="hero-bg">
-                <img src="assets/img/hero-bg.png" alt="Futuristic Office Background">
+                <picture>
+                    <source srcset="assets/img/hero-bg.webp" type="image/webp">
+                    <img src="assets/img/hero-bg.jpg" alt="" width="1920" height="1080" fetchpriority="high"
+                        decoding="async">
+                </picture>
                 <div class="overlay"></div>
             </div>
             <div class="container hero-content">
-                <h1 class="fade-in-up">Damos solución a <span class="highlight">su emprendimiento</span></h1>
-                <p class="fade-in-up delay-1">Desarrollo de Sistemas Empresariales. Especialistas en software a medida
-                    con más de 30 años de experiencia innovando para ti.</p>
+                <h1 class="fade-in-up">Damos solución a <span class="highlight">su empresa</span></h1>
+                <p class="fade-in-up delay-1">Desarrollo de sistemas empresariales a la medida. Más de 30 años de
+                    experiencia creando software que impulsa la operación de nuestros clientes.</p>
                 <div class="hero-btns fade-in-up delay-2">
                     <a href="#contact" class="btn-primary glow-effect">Comenzar Ahora</a>
                     <a href="#services" class="btn-secondary">Nuestros Servicios</a>
@@ -85,7 +130,11 @@
                     </div>
                     <div class="about-image reveal-right">
                         <div class="image-wrapper">
-                            <img src="assets/img/sketch.png" alt="Software Architecture Sketch">
+                            <picture>
+                                <source srcset="assets/img/sketch.webp" type="image/webp">
+                                <img src="assets/img/sketch.jpg" alt="Arquitectura de software dibujada en pizarra"
+                                    width="1024" height="1024" loading="lazy" decoding="async">
+                            </picture>
                             <div class="experience-badge">
                                 <span class="number">30+</span>
                                 <span class="text">Años de<br>Experiencia</span>
@@ -174,7 +223,7 @@
                             <i class="fa-solid fa-envelope"></i>
                             <div>
                                 <h4>Email</h4>
-                                <p>desisem.mx@gmail.com</p>
+                                <p><a href="mailto:desisem.mx@gmail.com">desisem.mx@gmail.com</a></p>
                             </div>
                         </div>
 
@@ -182,32 +231,32 @@
                             <i class="fa-solid fa-phone"></i>
                             <div>
                                 <h4>WHATSAPP</h4>
-                                <p>+52 22 1150 7567</p>
+                                <p><a href="https://wa.me/522211507567" target="_blank" rel="noopener noreferrer">+52 22 1150 7567</a></p>
                             </div>
                         </div>
 
                         <div class="social-links">
-                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://wa.me/522211507567" target="_blank" rel="noopener noreferrer"
+                                aria-label="Escríbanos por WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="mailto:desisem.mx@gmail.com" aria-label="Envíe un correo"><i
+                                    class="fa-solid fa-envelope"></i></a>
                         </div>
                     </div>
 
                     <div class="contact-form-wrapper">
                         <div class="form-group">
                             <label for="nombre">Nombre:</label>
-                            <input type="text" id="nombre" class="form-control" required>
+                            <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" required>
                         </div>
 
                         <div class="form-group">
                             <label for="asunto">Asunto:</label>
-                            <input type="text" id="asunto" class="form-control" required>
+                            <input type="text" id="asunto" name="asunto" class="form-control" autocomplete="off" required>
                         </div>
 
                         <div class="form-group">
                             <label for="mensaje">Mensaje:</label>
-                            <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+                            <textarea id="mensaje" name="mensaje" class="form-control" rows="4" autocomplete="off" required></textarea>
                         </div>
 
                         <button type="button" id="btnEnviar" class="btn-primary w-100">Enviar Mensaje</button>

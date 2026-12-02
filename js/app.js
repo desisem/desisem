@@ -100,7 +100,7 @@ function renderNews(items) {
         const newsCard = document.createElement('div');
         newsCard.classList.add('news-card', 'reveal-bottom');
         newsCard.innerHTML = `
-                <img src="assets/img/nota${item.id}.jpe" alt="${item.title}" class="news-img" onerror="this.src='assets/img/hero-bg.png'">
+                <img src="assets/img/nota${item.id}.jpe" alt="${item.title}" class="news-img" width="1408" height="768" loading="lazy" decoding="async" onerror="this.src='assets/img/hero-bg.jpg'">
                 <div class="news-content">
                     <span class="news-date">${formatDate(item.date)}</span>
                     <h3>${item.title}</h3>
