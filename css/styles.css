@@ -683,3 +683,122 @@ nav {
         display: none;
     }
 }
+
+/* Confianza */
+.band-trust {
+    padding: 70px 0;
+    background: var(--bg-darker);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    text-align: center;
+}
+
+.trust-num {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.trust-label {
+    font-size: 0.95rem;
+    color: var(--text-dim);
+}
+
+.trust-note {
+    margin: 56px 0 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+}
+
+.logo-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.logo-slot {
+    border: 1px dashed rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    padding: 18px 30px;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    min-width: 150px;
+    text-align: center;
+}
+
+/* Proceso */
+.process-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 50px;
+    padding: 0;
+}
+
+.process-step {
+    padding: 30px 24px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.process-step:hover {
+    border-color: rgba(0, 242, 234, 0.45);
+    transform: translateY(-4px);
+}
+
+.step-num {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(0, 242, 234, 0.38);
+    margin-bottom: 14px;
+}
+
+.process-step h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+.process-step p {
+    font-size: 0.96rem;
+    color: var(--text-dim);
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
