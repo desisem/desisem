@@ -533,6 +533,11 @@ nav {
     background: rgba(255, 255, 255, 0.1);
 }
 
+/* Botón del formulario a todo el ancho */
+.w-100 {
+    width: 100%;
+}
+
 /* Footer */
 .main-footer {
     padding: 40px 0;
@@ -545,6 +550,23 @@ nav {
 .footer-logo img {
     height: 30px;
     margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.footer-links a {
+    color: var(--text-dim);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
 }
 
 /* Animations */
