@@ -156,9 +156,9 @@ document.getElementById('btnEnviar').addEventListener('click', function() {
     const correoCompleto = usuario + "@" + dominio;
 
     // 2. Captura de los datos del formulario
-    const nombre = document.getElementById('name').value;
-    const asunto = document.getElementById('email').value;
-    const mensaje = document.getElementById('message').value;
+    const nombre = document.getElementById('nombre').value;
+    const asunto = document.getElementById('asunto').value;
+    const mensaje = document.getElementById('mensaje').value;
 
     // Validar que los campos no estén vacíos
     if (!nombre || !asunto || !mensaje) {
